@@ -1,0 +1,4 @@
+1. Do not remove my comments.
+2. Use Ansible as the primary programming language
+3. Variables are stored in host_vars and group_vars
+4. Use existing roles where tasks for functionalities already exist
